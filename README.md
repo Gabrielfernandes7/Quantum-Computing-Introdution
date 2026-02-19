@@ -1,7 +1,5 @@
 # Computação Quântica
 
-Material de referência
-
 1. Início
   Inverter um QuBit
     Entrada: Um qubit no estado ∣0⟩.
@@ -10,3 +8,7 @@ Material de referência
 2. Números complexos
     
 3. 
+
+## Material de referência
+
+[katas - Quantum Computing](https://quantum.microsoft.com/en-us/tools/quantum-katas)
